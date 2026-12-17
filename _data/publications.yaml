@@ -25,7 +25,7 @@ papers:
     image: "/assets/publications/2026_alignment_vla/image.gif"
     paper_pdf: "https://arxiv.org/abs/2607.13429"
     authors: "Dwip Dalal, Shivansh Patel, Chahit Jain, <b>Jeonghwan Kim</b>, Utkarsh Mishra, Alex Baratian, Hyeonjeong Ha, Heng Ji, Svetlana Lazebnik, Unnat Jain"
-    venue: "Preprint, 2026"
+    venue: "ICLR 2027"
     selected: y
 
   - title: "Constructive Distortion: Improving MLLMs with Attention-Guided Image Warping"

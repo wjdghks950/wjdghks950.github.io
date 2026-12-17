@@ -1,4 +1,7 @@
 # Featured papers in the order requested by the site owner.
+- text: 'Our paper <strong>Generalizable VLA Finetuning via Representation Anchoring and Language-Action Alignment</strong> was accepted to <strong>ICLR 2027</strong>.'
+  link: https://arxiv.org/abs/2607.13429
+  link_label: Paper
 - text: 'Our paper <strong>Mixture of Layers: Dynamic Layer Routing for Visual Reasoning</strong> was accepted to <strong>NeurIPS 2026</strong>.'
   link: https://wjdghks950.github.io/mol.github.io/
   link_label: Project
